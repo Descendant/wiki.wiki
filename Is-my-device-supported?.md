@@ -1,0 +1,15 @@
+Descendant supports a lot of devices.
+
+Every Treble enabled device is currently supported and the current builds for them can be found in our [download page](descendant.me/downloads).
+
+If you don't know which file to download, please, consider to check your CPU architecture via some app like [CPU-Z](https://play.google.com/store/apps/details?id=com.cpuid.cpu_z) and also if your phone supports or not seamless updates via [Treble Check App](https://play.google.com/store/apps/details?id=com.kevintresuelo.treble)
+
+Furthermore we also support non-treble enabled phones with device specific builds:
+
+* [Redmi Note 4 (mido)](https://forum.xda-developers.com/redmi-note-4/xiaomi-redmi-note-4-snapdragon-roms-kernels-recoveries--other-development/spjune-descendant-threedotzero-t3939797) 
+* [Asus ZenFone Max Pro M1 (x00t*)](https://forum.xda-developers.com/asus-zenfone-max-pro-m1/development/spjune-descendant-threedotzero-treble-t3939326)
+* [Xiaomi Redmi Note 5 Pro (whyred)](https://forum.xda-developers.com/redmi-note-5-pro/development/spjune-descendant-threedotzero-t3939349)
+* [Xiaomi Redmi Note 5 (vince)](https://forum.xda-developers.com/redmi-note-5/development/spjune-descendant-threedotzero-t3939661)
+
+**N.B.** We currently support **ONLY** OEM "treblization". 
+Community treble ports **WON'T** be supported.

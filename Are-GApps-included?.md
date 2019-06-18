@@ -4,7 +4,7 @@ No, we don't ship GApps.
 
 We have no license on Google's behalf to ship their software within Descendant. 
 
-**In the second place, less apps shipped more user choice.**
+**In the second place, less apps shipped means more user choice.**
 
 We highly care about user choice. 
 

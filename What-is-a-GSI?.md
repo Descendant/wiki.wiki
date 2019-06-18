@@ -1,0 +1,1 @@
+GSI stands for Generic System Image.  It is a file-system image that you flash to your device's system partition.  It is generic because it accesses hardware using the new standardized hardware APIs (so it should work on any treble-enabled device).

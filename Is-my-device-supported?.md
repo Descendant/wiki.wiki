@@ -10,6 +10,8 @@ Furthermore we also support non-treble enabled phones with device specific build
 * [Asus ZenFone Max Pro M1 (x00t*)](https://forum.xda-developers.com/asus-zenfone-max-pro-m1/development/spjune-descendant-threedotzero-treble-t3939326)
 * [Xiaomi Redmi Note 5 Pro (whyred)](https://forum.xda-developers.com/redmi-note-5-pro/development/spjune-descendant-threedotzero-t3939349)
 * [Xiaomi Redmi Note 5 (vince)](https://forum.xda-developers.com/redmi-note-5/development/spjune-descendant-threedotzero-t3939661)
+* [Xiaomi Mi A1 (tissot)](https://forum.xda-developers.com/mi-a1/development/spapril-descendant-xiaomi-mi-a1-t3917698)
+* [Xiaomi Redmi Note 7 (lavender)](https://forum.xda-developers.com/redmi-note-7/development/rom-descendant-3-1-1-xiaomi-redmi-note-7-t3948048)
 
 **N.B.** We currently support **ONLY** OEM "treblization". 
 Community treble ports **WON'T** be supported.

@@ -6,7 +6,7 @@ Let's try to figure it out in the appropriate way.
 
 We don't care about your issue, sorry.
 
-**Is your deviec running a Treble/non-treble version of Descendant?**
+**Is your device running a Treble/non-treble version of Descendant?**
 
 If yes, please take a log following these steps based on the occurrence:
 

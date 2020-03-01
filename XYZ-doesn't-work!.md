@@ -2,7 +2,7 @@ Oh, sorry to hear that.
 
 Let's try to figure it out in the appropriate way.
 
-**You're device is running a community treble port?**
+**Your device is running a community treble port?**
 
 We don't care about your issue, sorry.
 

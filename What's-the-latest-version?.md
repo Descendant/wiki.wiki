@@ -1,1 +1,1 @@
-You can always be updated via our [download page](descendant.me/downloads) or via our [blog page](descendant.me/blog) !
+You can always be updated via our [download page](https://downloads.descendant.me/) or via our [blog page](https://descendant.me/blog) !

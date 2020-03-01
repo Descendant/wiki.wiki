@@ -1,11 +1,3 @@
-No, we don't ship GApps. 
+Yes, starting with Descendant X, released on March 2020, GApps are included in all Descendant releases.
 
-**In the first place, it's illegal.**
-
-We have no license on Google's behalf to ship their software within Descendant. 
-
-**In the second place, less apps shipped means more user choice.**
-
-We highly care about user choice. 
-
-And if we can make you choose, we'll always do so. 
+We however, highly care about user choice. We will keep in mind your suggestions as to which apps we should ship with Descendant. Currently a set of minimal (nano) Google Apps are shipped with Descendant. 
